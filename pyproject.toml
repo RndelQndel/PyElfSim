@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyelfsim"
+version = "0.1.0"
+description = "ARM Assembly Emulator using Unicorn Engine and PyQt6"
+authors = [
+  { name = "RndelQndel" },
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "PyQt6>=6.4.0",
+    "unicorn>=2.0.0",
+]
+
+[project.scripts]
+pyelfsim = "pyelfsim.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
